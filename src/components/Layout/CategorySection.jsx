@@ -32,10 +32,10 @@ const CategorySection = () => {
 
     return (
         <section className='font-dm w-full py-20'>
-            <div className='max-w-7xl w-full mx-auto px-8'>
+            <div className='max-w-7xl w-full mx-auto lg:px-8 px-4'>
 
                 {/* Category Grid */}
-                <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 pt-10'>
+                <div className='grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 pt-10'>
 
                     {categories.map((category) => (
                         <div

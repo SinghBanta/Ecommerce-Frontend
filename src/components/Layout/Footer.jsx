@@ -13,7 +13,7 @@ import {
 const Footer = () => {
   return (
     <footer className="bg-[#101010] text-white">
-      <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
+      <div className="mx-auto max-w-7xl lg:px-8 px-4 py-16 lg:px-8">
 
         {/* Main Footer */}
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-10">
@@ -130,10 +130,10 @@ const Footer = () => {
                   className="shrink-0 text-[#F56900]"
                 />
                 <a
-                  href="tel:+910000000000"
+                  href="tel:+919053385477"
                   className="transition-colors hover:text-[#F56900]"
                 >
-                  +91 00000 00000
+                  +91 9053385477
                 </a>
               </li>
 
@@ -146,7 +146,7 @@ const Footer = () => {
                   href="mailto:support@example.com"
                   className="break-all transition-colors hover:text-[#F56900]"
                 >
-                  support@example.com
+                  singhbanta84@gmail.com
                 </a>
               </li>
 
@@ -168,7 +168,7 @@ const Footer = () => {
                   className="shrink-0 text-[#F56900]"
                 />
                 <span>
-                  Your Business Address,
+                  Mohali, Punjab
                   <br />
                   India
                 </span>

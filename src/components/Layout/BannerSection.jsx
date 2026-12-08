@@ -11,7 +11,7 @@ const BannerSection = () => {
         className="flex flex-col justify-center items-center w-full h-[600px] bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${banner})` }}
       >
-        <div className="flex flex-col items-start w-full max-w-[1280px] px-8">
+        <div className="flex flex-col items-start w-full max-w-[1280px] px-4 lg:px-8">
 
           <div className="max-w-[650px] w-full flex flex-col items-start gap-6">
 
@@ -73,48 +73,48 @@ const BannerSection = () => {
       </div>
 
       {/* Search Form */}
-      <form
-        onSubmit={(e) => e.preventDefault()}
-        className="relative z-10 max-w-[800px] w-[90%] mx-auto p-[30px] rounded-xl shadow-md -mt-[40px] bg-white"
-      >
+
+      <form className="relative z-10 max-w-[800px] w-[90%] mx-auto p-3 sm:p-5 md:p-[30px] rounded-xl shadow-md -mt-6 sm:-mt-8 md:-mt-[40px] bg-white">
+
         <div className="relative">
 
+          {/* Search Icon */}
           <svg
-            className="pointer-events-none absolute left-1 top-1/2 h-8 w-8 -translate-y-1/2"
+            className="hidden sm:block pointer-events-none absolute left-3 lg:left-1 top-1/2 h-5 w-5 lg:h-8 lg:w-8 -translate-y-1/2"
             fill="none"
             viewBox="0 0 24 24"
             stroke="#F56900"
             strokeWidth="2"
           >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M21 21l-4.35-4.35M17 10.5a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z"
-            />
+            <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-4.35-4.35M17 10.5a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z" />
           </svg>
 
+          {/* Search Input */}
           <input
             type="text"
             placeholder="Search for products..."
-            className="w-full h-[55px] pl-12 pr-36 border-0 rounded-lg outline-none transition-all font-semibold"
+            className="w-full h-[48px] sm:h-[55px] pl-3 sm:pl-12 pr-28 sm:pr-36 border-0 rounded-lg outline-none transition-all font-semibold text-xs sm:text-sm md:text-base"
           />
 
+          {/* Search Button */}
           <button
             type="submit"
-            className="absolute flex items-center gap-3 right-1.5 top-1/2 -translate-y-1/2 bg-[#f56900] hover:bg-[#C2500A] text-white px-7 py-4 rounded-lg font-medium transition-all cursor-pointer"
+            className="absolute flex items-center gap-1 sm:gap-2 right-1.5 top-1/2 -translate-y-1/2 bg-[#f56900] hover:bg-[#C2500A] text-white px-2.5 py-2 sm:px-5 sm:py-3 md:px-7 md:py-4 rounded-lg text-xs sm:text-sm md:text-base font-medium transition-all cursor-pointer"
           >
-            Search Products
+            Search
+            <span className="hidden sm:inline">Products</span>
 
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
+              width="18"
+              height="18"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
+              className="w-4 h-4 sm:w-5 sm:h-5"
             >
               <path d="M18 8L22 12L18 16" />
               <path d="M2 12H22" />
@@ -122,7 +122,9 @@ const BannerSection = () => {
           </button>
 
         </div>
+
       </form>
+
 
     </section>
   );

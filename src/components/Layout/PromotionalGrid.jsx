@@ -39,7 +39,7 @@ const categories = [
 
 const PromotionalGrid = () => {
   return (
-    <section className="w-full py-16 px-5 font-dm">
+    <section className="w-full py-16 lg:px-5 px-4 font-dm">
       <div className="max-w-[1280px] mx-auto">
 
         {/* Heading */}

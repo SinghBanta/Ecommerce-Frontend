@@ -5,15 +5,17 @@ import logo from "../../assets/logo-original-Photoroom.png";
 
 const Navbar = () => {
 
-    const navigate = useNavigate();
+  const navigate = useNavigate();
 
+    // Login status
     const [isLoggedIn, setIsLoggedIn] = useState(
         !!localStorage.getItem('token')
     );
 
+    // Profile dropdown status
     const [showProfileMenu, setShowProfileMenu] = useState(false);
 
-    // Check login status whenever authentication changes
+    // Listen for login/logout changes
     useEffect(() => {
 
         const checkAuth = () => {
@@ -32,18 +34,16 @@ const Navbar = () => {
 
     }, []);
 
-    // Handle Account / Profile click
+    // Profile click
     const handleAccountClick = () => {
-
         if (isLoggedIn) {
             setShowProfileMenu(prev => !prev);
         } else {
-            navigate('/login');
+            navigate('/register');
         }
-
     };
 
-    // Logout functionality
+    // Logout
     const handleLogout = () => {
 
         localStorage.removeItem('token');
@@ -53,9 +53,9 @@ const Navbar = () => {
 
         window.dispatchEvent(new Event('authChange'));
 
-        navigate('/login');
-
+        navigate('/register');
     };
+
 
     return (
 
@@ -137,10 +137,6 @@ const Navbar = () => {
 
                     <div className="flex items-center justify-end gap-1 lg:w-1/3">
 
-                       
-
-                        
-
                          {/* Wishlist */}
                         <button
                             type="button"
@@ -203,10 +199,10 @@ const Navbar = () => {
                                 // Not logged-in: Show Login button
                                 <button
                                     type="button"
-                                    onClick={() => navigate('/login')}
+                                    onClick={() => navigate('/register')}
                                     className="flex items-center gap-3 font-semibold bg-[#f56900] py-2 px-6 text-white rounded-lg cursor-pointer hover:bg-white border-2 border-[#f56900] hover:text-[#f56900] transition-colors duration-200"
                                 >
-                                    Login
+                                    Register
                                 </button>
 
                             )}
