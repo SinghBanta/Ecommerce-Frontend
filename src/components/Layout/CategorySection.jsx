@@ -1,34 +1,41 @@
 
+import tab from "../../assets/tab-Photoroom.png";
+import headphone from "../../assets/headphone-Photoroom.png";
+import smartwatch from "../../assets/product-cat-4.webp";
+import earbuds from "../../assets/product-cat-5.webp";
+import speaker from "../../assets/banner-speaker.png"; 
 
 const CategorySection = () => {
 
-    const categories = [
-        {
-            id: 1,
-            name: "Mobile Tablets",
-            image: "src/assets/tab-Photoroom.png"
-        },
-        {
-            id: 2,
-            name: "Headphones",
-            image: "src/assets/headphone-Photoroom.png"
-        },
-        {
-            id: 3,
-            name: "Smart Watches",
-            image: "src/assets/product-cat-4.webp"
-        },
-        {
-            id: 4,
-            name: "Earbuds",
-            image: "src/assets/product-cat-5.webp"
-        },
-        {
-            id: 5,
-            name: "Speakers",
-            image: "src/assets/banner-speaker.png"
-        }
-    ];
+    
+
+const categories = [
+    {
+        id: 1,
+        name: "Mobile Tablets",
+        image: tab
+    },
+    {
+        id: 2,
+        name: "Headphones",
+        image: headphone
+    },
+    {
+        id: 3,
+        name: "Smart Watches",
+        image: smartwatch
+    },
+    {
+        id: 4,
+        name: "Earbuds",
+        image: earbuds
+    },
+    {
+        id: 5,
+        name: "Speakers",
+        image: speaker
+    }
+];
 
     return (
         <section className='font-dm w-full py-20'>

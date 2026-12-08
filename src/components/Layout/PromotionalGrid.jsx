@@ -1,41 +1,46 @@
 
 import React from "react";
 
+import mobile from "../../assets/mobile.png";
+import headphones from "../../assets/headphoneset.png";
+import smartwatch from "../../assets/smartwatch.png";
+import earbuds from "../../assets/earbuds.png";
+import gamingheadset from "../../assets/gaminheadset.png";
+import laptop from "../../assets/laptop.png";
+
 const categories = [
   {
     name: "Smartphones",
-    image: "src/assets/mobile.png",
+    image: mobile,
     span: "lg:col-span-4",
   },
   {
     name: "Headphones",
-    image: "src/assets/headphoneset.png",
+    image: headphones,
     span: "lg:col-span-3",
   },
   {
-    name: "Smart Watches",   
-    image: "src/assets/smartwatch.png",
+    name: "Smart Watches",
+    image: smartwatch,
     span: "lg:col-span-5",
   },
-  
   {
-    name: "Wireless Earbuds",   
-    image: "src/assets/earbuds.png",
+    name: "Wireless Earbuds",
+    image: earbuds,
     span: "lg:col-span-3",
   },
-  
   {
-    name: "Gaming Accessories",  
-    image: "src/assets/gaminheadset.png",
+    name: "Gaming Accessories",
+    image: gamingheadset,
     span: "lg:col-span-5",
   },
   {
-    name: "Laptops", 
-    image: "src/assets/laptop.png",
+    name: "Laptops",
+    image: laptop,
     span: "lg:col-span-4",
   },
-  
 ];
+
 
 const PromotionalGrid = () => {
   return (
