@@ -7,6 +7,7 @@ import smartwatch from "../../assets/smartwatch.png";
 import earbuds from "../../assets/earbuds.png";
 import gamingheadset from "../../assets/gaminheadset.png";
 import laptop from "../../assets/laptop.png";
+import {Link} from "react-router-dom";
 
 const categories = [
   {
@@ -56,8 +57,6 @@ const PromotionalGrid = () => {
           <h2 className="text-xl md:text-5xl font-bold text-[#171717]">
             Shop By <span className="text-[#F56900]">Categories</span>
           </h2>
-
-        
         </div>
 
         {/* Grid */}
@@ -99,9 +98,11 @@ const PromotionalGrid = () => {
                   {category.count}
                 </p>
 
+                <Link to="/shop">
                 <span className="inline-block text-[#F56900] text-sm font-semibold mt-3 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
                   Explore Now →
                 </span>
+                </Link>
 
               </div>
 
