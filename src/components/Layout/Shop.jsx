@@ -32,6 +32,19 @@ const categories = [
     { name: "Laptops", icon: (<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-laptop preview-icon"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z" /><path d="M20.054 15.987H3.946" /></svg>)},
 ];
 
+import productMobile from "../assets/productMobile.png";
+import wirelessheadphone from "../assets/wirelessheadphone.png";
+import smartwatchnew from "../assets/smartwatchnew.png";
+import wirelessearbuds from "../assets/wirelessearbuds.png";
+import gamingheadset from "../assets/gamingheadset.png";
+import lightkeyboard from "../assets/lightkeyboard.png";
+import laptopproduct from "../assets/laptopproduct.png";
+import bluetoothSpeakerwireless from "../assets/bluetoothSpeakerwireless.png";
+import tabletphone from "../assets/tabletphone.png";
+import headphonenormal from "../assets/headphonenormal.png";
+import bluetoothspeaker from "../assets/bluetoothspeaker.png";
+import fitnesswatch from "../assets/fitnesswatch.png";
+
 const products = [
     {
         id: 1,
@@ -40,8 +53,7 @@ const products = [
         price: 89999,
         rating: 4.5,
         reviews: 1200,
-        image: "src/assets/productMobile.png",
-        // isNew: true,
+        image: productMobile,
     },
     {
         id: 2,
@@ -50,7 +62,7 @@ const products = [
         price: 4999,
         rating: 4.5,
         reviews: 856,
-        image: "src/assets/wirelessheadphone.png",
+        image: wirelessheadphone,
     },
     {
         id: 3,
@@ -59,8 +71,7 @@ const products = [
         price: 6999,
         rating: 4.6,
         reviews: 723,
-        image: "src/assets/smartwatchnew.png",
-        // isNew: true,
+        image: smartwatchnew,
     },
     {
         id: 4,
@@ -69,7 +80,7 @@ const products = [
         price: 2499,
         rating: 4.4,
         reviews: 927,
-        image: "src/assets/wirelessearbuds.png",
+        image: wirelessearbuds,
     },
     {
         id: 5,
@@ -78,7 +89,7 @@ const products = [
         price: 3999,
         rating: 4.7,
         reviews: 640,
-        image: "src/assets/gamingheadset.png",
+        image: gamingheadset,
     },
     {
         id: 6,
@@ -87,7 +98,7 @@ const products = [
         price: 2999,
         rating: 4.6,
         reviews: 531,
-        image: "src/assets/lightkeyboard.png",
+        image: lightkeyboard,
     },
     {
         id: 7,
@@ -96,7 +107,7 @@ const products = [
         price: 65999,
         rating: 4.5,
         reviews: 712,
-        image: "src/assets/laptopproduct.png",
+        image: laptopproduct,
     },
     {
         id: 8,
@@ -105,7 +116,7 @@ const products = [
         price: 3499,
         rating: 4.4,
         reviews: 603,
-        image: "src/assets/bluetoothSpeakerwireless.png",
+        image: bluetoothSpeakerwireless,
     },
     {
         id: 9,
@@ -114,8 +125,7 @@ const products = [
         price: 24999,
         rating: 4.5,
         reviews: 430,
-        image: "src/assets/tabletphone.png",
-        // isNew: true,
+        image: tabletphone,
     },
     {
         id: 10,
@@ -124,7 +134,7 @@ const products = [
         price: 5999,
         rating: 4.6,
         reviews: 350,
-        image: "src/assets/headphonenormal.png",
+        image: headphonenormal,
     },
     {
         id: 11,
@@ -133,7 +143,7 @@ const products = [
         price: 1999,
         rating: 4.3,
         reviews: 280,
-        image: "src/assets/bluetoothspeaker.png",
+        image: bluetoothspeaker,
     },
     {
         id: 12,
@@ -142,7 +152,7 @@ const products = [
         price: 4499,
         rating: 4.5,
         reviews: 520,
-        image: "src/assets/fitnesswatch.png",
+        image: fitnesswatch,
     },
 ];
 
