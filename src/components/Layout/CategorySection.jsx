@@ -7,8 +7,6 @@ import speaker from "../../assets/banner-speaker.png";
 
 const CategorySection = () => {
 
-    
-
 const categories = [
     {
         id: 1,

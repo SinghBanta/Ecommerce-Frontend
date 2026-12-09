@@ -95,25 +95,27 @@ const Navbar = () => {
                             <li className="group relative">
                                 <Link
                                     to="/"
-                                    aria-current="page"
-                                    className="border-b border-stone-900 flex items-center gap-1 pb-1 text-[13px] font-medium uppercase tracking-[0.12em] text-stone-600 transition-colors duration-200 hover:text-stone-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-stone-900"
+                                   
+                                    className="flex items-center gap-1 pb-1 text-[13px] font-medium uppercase tracking-[0.12em] text-stone-600 transition-colors duration-200 hover:text-stone-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-stone-900"
                                 >
                                     Home
                                 </Link>
                             </li>
 
                             <li className="group relative">
-                                <button
-                                    type="button"
+                                <Link
+                                    to="/shop"
+                                    
                                     className="cursor-pointer flex items-center gap-1 pb-1 text-[13px] font-medium uppercase tracking-[0.12em] text-stone-600 transition-colors duration-200 hover:text-stone-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-stone-900"
                                 >
                                     Shop
-                                </button>
+                                </Link>
                             </li>
 
                             <li>
                                 <Link
                                     to="/about"
+                                  
                                     className="block pb-1 text-[13px] font-medium uppercase tracking-[0.12em] text-stone-600 transition-colors duration-200 hover:text-stone-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-stone-900"
                                 >
                                     About

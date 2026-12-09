@@ -7,7 +7,7 @@ import 'react-toastify/dist/ReactToastify.css';
 import Login from './pages/Login';
 import Home from './pages/Home';
 import Register from './pages/Register';
-
+import ShopProduct from './pages/ShopProduct';
 import './App.css';
 
 function App() {
@@ -17,6 +17,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
+        <Route path="/shop" element={<ShopProduct />} />
       </Routes>
 
       <ToastContainer
