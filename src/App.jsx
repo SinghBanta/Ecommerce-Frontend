@@ -8,6 +8,7 @@ import Login from './pages/Login';
 import Home from './pages/Home';
 import Register from './pages/Register';
 import ShopProduct from './pages/ShopProduct';
+import AboutPage from './pages/AboutPage';
 import './App.css';
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
         <Route path="/shop" element={<ShopProduct />} />
+        <Route path="/about" element={<AboutPage />} />
       </Routes>
 
       <ToastContainer

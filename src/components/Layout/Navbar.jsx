@@ -137,7 +137,7 @@ const Navbar = () => {
                         />
                     </Link>
 
-                    <div className="flex items-center justify-end gap-1 lg:w-1/3">
+                    <div className="flex items-center justify-end lg:gap-1 lg:w-1/3">
 
                          {/* Wishlist */}
                         <button
