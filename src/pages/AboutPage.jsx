@@ -300,10 +300,10 @@ const About = () => {
               Why Shop With <span className="text-[#F56900]">Us?</span>
             </h2>
 
-            <p className="mt-4 leading-7 text-gray-600">
+            {/* <p className="mt-4 leading-7 text-gray-600">
               We aim to make every step of your shopping journey
               convenient, reliable and enjoyable.
-            </p>
+            </p> */}
           </div>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
